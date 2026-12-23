@@ -1,0 +1,23 @@
+{
+
+Copy path
+
+rewrites
+:
+[
+
+Copy path
+
+0
+:
+{
+
+Copy path
+source
+:
+"/(.*)"
+
+Copy path
+destination
+:
+"/index.html"
